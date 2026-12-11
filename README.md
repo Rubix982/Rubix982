@@ -1,6 +1,6 @@
 # About Me
 
-Backend and infrastructure engineer focused on cloud, security, and distributed systems at Securiti.ai / Veeam.
+Backend and infrastructure engineer focused on cloud, security, and distributed systems at [Veeam](https://www.veeam.com/).
 
 Outside work, I explore mechanistic interpretability: editing facts into language models is easy enough ... understanding what happens to the surrounding knowledge is considerably more interesting.
 
